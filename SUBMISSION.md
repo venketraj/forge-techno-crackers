@@ -2,6 +2,14 @@
 
 A language-agnostic SOC for autonomous agent misuse, built around runtime taint propagation and dynamic OWASP-inspired detection rules.
 
+## Judge-facing demo artifact
+
+The important evaluation artifact is in the `forge-demo-asset/` folder.
+
+- Final presentation PDF: `forge-demo-asset/Agentic AI Runtime SOC_Final.pdf`
+- The final slide includes the demo video link for reviewers.
+- This PDF is the presentation-ready handoff artifact for judges and should be opened during the live walkthrough.
+
 ---
 
 ## Problem

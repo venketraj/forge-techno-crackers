@@ -14,6 +14,16 @@ This project simulates an AI-enabled operations agent that receives user input, 
 
 Instead of relying on prompt-only filtering, the system treats behavior as the primary security signal. If tainted input drives a privileged infrastructure mutation, the runtime flags the session and triggers containment.
 
+## Important judge artifact
+
+The key demo artifact for evaluation is located in the `forge-demo-asset/` folder.
+
+- Final presentation PDF: `forge-demo-asset/Agentic AI Runtime SOC_Final.pdf`
+- The final slide includes the live demo video link for judges and reviewers.
+- This PDF is the intended artifact to open during walkthroughs and review.
+
+This artifact is the primary handoff file for live judging and should be treated as the presentation-ready deliverable.
+
 ## Why this project matters
 
 Modern AI systems often receive untrusted input and then perform powerful actions. A malicious or compromised agent can still appear legitimate if it calls an authorized tool, but the real problem is the data provenance behind that action.
@@ -95,6 +105,8 @@ This approach is intentionally language-agnostic. Detection does not depend on E
 ├── core/
 │   ├── __init__.py
 │   └── config.py
+├── forge-demo-asset/
+│   └── Agentic AI Runtime SOC_Final.pdf
 ├── scenarios/
 │   ├── run_a_baseline.py
 │   ├── run_b_evasion.py
